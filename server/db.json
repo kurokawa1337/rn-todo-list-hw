@@ -1,0 +1,16 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "text": "Вивчити основи React Native",
+      "completed": true,
+      "createdAt": 1734200000000
+    },
+    {
+      "id": "2",
+      "text": "Підключити json-server до Expo додатку",
+      "completed": false,
+      "createdAt": 1734203600000
+    }
+  ]
+}
